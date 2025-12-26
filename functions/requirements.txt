@@ -1,0 +1,7 @@
+firebase-functions==0.1.0
+firebase-admin>=6.0.0
+
+openai>=1.0.0
+deep-translator>=1.11.4
+langdetect>=1.0.9
+requests>=2.31.0
